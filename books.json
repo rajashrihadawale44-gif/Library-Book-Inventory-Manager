@@ -1,0 +1,8 @@
+{
+    "B001": {
+        "book_id": "B001",
+        "title": "Python Programming",
+        "author": "John Smith",
+        "issued": false
+    }
+}
